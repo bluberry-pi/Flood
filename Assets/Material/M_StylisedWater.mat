@@ -12,6 +12,8 @@ Material:
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords:
+  - _ALPHAPREMULTIPLY_ON
+  - _RECEIVE_SHADOWS_OFF
   - _SURFACE_TYPE_TRANSPARENT
   m_InvalidKeywords: []
   m_LightmapFlags: 4
@@ -85,12 +87,12 @@ Material:
     - _Posterize_Steps: 0
     - _QueueControl: 1
     - _QueueOffset: 0
-    - _ReceiveShadows: 1
+    - _ReceiveShadows: 0
     - _Refraction_Scale: 0.03
     - _Refraction_Speed: 0.01
     - _Refraction_Strength: 0.003
     - _Speed: 0
-    - _SrcBlend: 5
+    - _SrcBlend: 1
     - _SrcBlendAlpha: 1
     - _Surface: 1
     - _SurfaceFoamDistortion: 0
@@ -107,9 +109,9 @@ Material:
     m_Colors:
     - White: {r: 1, g: 1, b: 1, a: 1}
     - _Base: {r: 0, g: 0, b: 0, a: 0}
-    - _Deep_Color: {r: 0.019607844, g: 0.3019608, b: 0.3882353, a: 1}
+    - _Deep_Color: {r: 0.011764706, g: 0.22352941, b: 0.3019608, a: 1}
     - _Foam_Color: {r: 0, g: 0, b: 0, a: 0}
-    - _Horizon_Color: {r: 0.019607844, g: 0.3019608, b: 0.3882353, a: 1}
+    - _Horizon_Color: {r: 0.011764706, g: 0.22352941, b: 0.3019608, a: 1}
     - _Intersection_Foam_Color: {r: 1, g: 1, b: 1, a: 1}
     - _Offset: {r: 0, g: 0, b: 0, a: 0}
     - _Overlay: {r: 0, g: 0, b: 0, a: 0}
