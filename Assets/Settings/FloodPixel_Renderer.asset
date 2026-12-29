@@ -74,7 +74,7 @@ MonoBehaviour:
     outlineMaterial: {fileID: 2100000, guid: 61d77b0acb1a4d2479b7f73500cf593b, type: 2}
     compositeMaterial: {fileID: 2100000, guid: 25ffe5f110fd9a34a86ce64a5498ab9a, type: 2}
     upscaleMaterial: {fileID: 2100000, guid: 3aa9b113e29784946a0a0616f17c960f, type: 2}
-    lineTint: {r: 0.101960786, g: 0.101960786, b: 0.101960786, a: 1}
+    lineTint: {r: 0.08, g: 0.08, b: 0.08, a: 1}
     creaseTint: {r: 1, g: 1, b: 1, a: 1}
     flipPalettes: 0
     lineDarken: 0.383
