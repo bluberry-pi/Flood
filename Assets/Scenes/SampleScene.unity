@@ -343,7 +343,7 @@ MonoBehaviour:
   m_RequiresOpaqueTextureOption: 2
   m_CameraType: 0
   m_Cameras: []
-  m_RendererIndex: -1
+  m_RendererIndex: 2
   m_VolumeLayerMask:
     serializedVersion: 2
     m_Bits: 1
@@ -5260,7 +5260,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 34f1968704d00f240967401726a3a48a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.53
+      value: 2.1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 34f1968704d00f240967401726a3a48a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -15437,7 +15437,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5e9f57b2b6e7ac84bb2b9c627284c1ea, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.39
+      value: 0.77
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5e9f57b2b6e7ac84bb2b9c627284c1ea, type: 3}
       propertyPath: m_LocalPosition.z
