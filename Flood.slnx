@@ -1,4 +1,7 @@
 ﻿<Solution>
+  <Project Path="Unity.RenderPipelines.GPUDriven.Runtime.csproj" />
+  <Project Path="ProPixelizer.csproj" />
+  <Project Path="Unity.RenderPipelines.Universal.Editor.csproj" />
   <Project Path="Assembly-CSharp.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
 </Solution>

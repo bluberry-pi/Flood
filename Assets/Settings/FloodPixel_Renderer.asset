@@ -89,7 +89,7 @@ MonoBehaviour:
     concaveZCutoff: 1
     kernelRadius: 1
     zDeltaCutoff: 0.21
-    angleZCutoff: 0.815
+    angleZCutoff: 0.3
     angleZScale: 4
     depthDiffLow: 0
     depthDiffHigh: 0.05
