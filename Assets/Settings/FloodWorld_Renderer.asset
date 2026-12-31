@@ -70,7 +70,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FloodWorldPixels
   m_Active: 1
   shader: {fileID: 4800000, guid: 2a787cf7d228450fa7e83f3d1c4854ec, type: 3}
-  pixelSize: 3
+  pixelSize: 5
   includeWater: 1
   showInSceneView: 1
   outlineWidth: 1
